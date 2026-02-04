@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: Gateway
+  cloud:
+    gateway:
+      routes:
+        - id: college-attendance
+          uri: lb://COLLEGE-ATTENDANCE
+          predicates:
+            - Path=/attendance/**
+          filters:
+            - name: CircuitBreaker
+              args:
+                name: scb
+                fallbackUri: forward:/back/up
+                    
+        - id: StudentServ
+          uri: http://localhost:2000
+          predicates: 
+            - Path=/student/**
+server:
+  port: 2003
