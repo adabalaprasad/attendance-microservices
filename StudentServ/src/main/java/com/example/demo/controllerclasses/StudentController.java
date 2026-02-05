@@ -31,14 +31,14 @@ public class StudentController
     public StudentResDTO addStudent(@RequestBody Student student) 
     {
     	
-    	Student stud=service.addStudent(student);
+    	Student s=service.addStudent(student);
     	StudentResDTO res=new StudentResDTO();
     	
-    	if(stud!=null)
+    	if(s!=null)
     	{
     		res.setStatus("OK");
 		    res.setMessage("Student data added Successfully");
-		    res.setDto(stud);    
+		    res.setDto(s);    
     	}
     	else
     	{
