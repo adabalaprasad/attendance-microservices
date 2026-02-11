@@ -5,11 +5,17 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
-  config:
-    import: configserver:http://localhost:8888
+ # config:
+  #  import: configserver:http://localhost:8888
+  datasource:
+    url: jdbc:postgresql://localhost:5432/collegeattendance
+    username: postgres
+    password: 1234
 eureka:
   instance:
     hostname: localhost
   client:
     register-with-eureka: true
     fetch-registry: true
+server:
+  port: 2002

@@ -12,7 +12,6 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-
 import com.example.demo.dtoclasses.StudentResDTO;
 import com.example.demo.dtoclasses.StudentRespDTO;
 import com.example.demo.entityclasses.Student;
